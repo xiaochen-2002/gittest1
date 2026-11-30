@@ -16,8 +16,10 @@ export default function InputCard({ onResult }) {
 
     try {
       const res = await fetch(`${API}/api/analyze`, {
+
         method: "POST",
         headers: { "Content-Type": "application/json" },
+        credentials: "include",
         body: JSON.stringify({ text }),
       });
 
